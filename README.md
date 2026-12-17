@@ -30,7 +30,7 @@ Use cases: SOC and NOC analyst, systems and datacenter monitoring, centralized o
 | 2026 | SIABench, "Before You Hand Over the Wheel", [arXiv 2603.06422](https://arxiv.org/abs/2603.06422) | 135 alert scenarios; 11 LLMs | [V] |
 | 2026 | TriCalRAG: retrieval benchmark for on-prem LLM RCA, [arXiv 2609.14762](https://arxiv.org/abs/2609.14762) | On-prem RCA, fits on-prem constraint | [V] |
 | 2026 | LLM-enhanced log anomaly detection benchmark, [arXiv 2604.12218](https://arxiv.org/abs/2604.12218) | HDFS, BGL, Thunderbird, Spirit | [V] |
-| 2026 | RCA gap in LLM log anomaly detection, [arXiv 2602.06777](https://arxiv.org/abs/2602.06777) | Most systems output only binary scores | [V] |
+| 2026 | Chagna and Goldschmidt, "Next-generation cyberattack detection with large language models: anomaly analysis across heterogeneous logs", [arXiv 2602.06777](https://arxiv.org/abs/2602.06777) | Reported: Most systems output only binary scores | [V] |
 | 2025 | CyberSOCEval (Meta + CrowdStrike), [arXiv 2509.20166](https://arxiv.org/abs/2509.20166) | Malware analysis and threat-intel reasoning benchmark | [V] |
 | 2025 | R-Log: reasoning-based RL for log analysis, [arXiv 2509.25987](https://arxiv.org/abs/2509.25987) | Anomaly detection + RCA | [V] |
 | 2025 | LogReasoner, [arXiv 2509.20798](https://arxiv.org/abs/2509.20798) | Coarse-to-fine reasoning on logs | [V] |
